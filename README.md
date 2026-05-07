@@ -21,6 +21,14 @@ npm run dev
 
 The app will run on the local Vite URL printed by the terminal.
 
+## Deployment
+
+The app is configured for GitHub Pages at:
+
+```text
+https://aquib-dev-commits.github.io/form_builder/
+```
+
 ## Scripts
 
 ```bash
