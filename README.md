@@ -29,6 +29,8 @@ The app is configured for GitHub Pages at:
 https://aquib-dev-commits.github.io/form_builder/
 ```
 
+The published build is served from the `gh-pages` branch.
+
 ## Scripts
 
 ```bash
